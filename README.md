@@ -84,7 +84,7 @@ git clone https://github.com/gabriel-landim1/security.git
 
 Acesse a pasta criada pelo Git:
 ```
-cd nome-da-pasta
+cd security
 ```
 
 ### ➡️ 3. Construir a imagem
